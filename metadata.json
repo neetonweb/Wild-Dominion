@@ -1,0 +1,6 @@
+{
+  "name": "Serpent: Wild Dominion",
+  "description": "A 3D open-world wildlife survival and evolution simulator where you hunt, grow, evolve species, and dominate a living multi-biome ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
